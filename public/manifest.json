@@ -1,0 +1,12 @@
+{
+  "name": "JoeNetz - Tech Without Stress",
+  "short_name": "JoeNetz",
+  "description": "Africa's technology ecosystem for learning, digital services, AI, and community.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#2563EB",
+  "icons": [
+    { "src": "/logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
